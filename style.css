@@ -13,7 +13,7 @@ body {
 }
 
 .intro {
-  background-color: #aaffffaa;
+  background-color: #aaffffcc;
   border: 2px solid #000000;
   width: 300px;
   height: 150px;
@@ -24,7 +24,7 @@ body {
 }
 
 .summary {
-    background-color: #fff555aa;
+    background-color: #fff555cc;
     border: 2px solid #000000;
     width: 250px;
     height: 200px;
@@ -50,7 +50,7 @@ body {
 }
 
 .explanation {
-    background-color: #ff5555aa;
+    background-color: #ff5555cc;
     border: 2px solid #000000;
     width: 500px;
     height: 425px;
@@ -63,7 +63,7 @@ body {
 }
 
 .participation {
-    background-color: #5555ffaa;
+    background-color: #5555ffcc;
     border: 2px solid #000000;
     width: 500px;
     height: 525px;
@@ -76,7 +76,7 @@ body {
 }
 
 .benefits {
-    background-color: #ff7b00aa;
+    background-color: #ff7b00cc;
     border: 2px solid #000000;
     width: 500px;
     height: 200px;
@@ -89,7 +89,7 @@ body {
 }
 
 .requirements {
-    background-color: #ff55ffaa;
+    background-color: #ff55ffcc;
     border: 2px solid #000000;
     width: 500px;
     height: 750px;
@@ -102,7 +102,7 @@ body {
 }
 
 .sidebar {
-    background-color: #55ffffaa;
+    background-color: #55ffffcc;
     border: 2px solid #000000;
     width: 500px;
     height: 475px;
